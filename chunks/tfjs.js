@@ -1,73 +1,46 @@
-(window["webpackJsonpGUI"] = window["webpackJsonpGUI"] || []).push([["tfjs"],[
-/* 0 */,
-/* 1 */,
-/* 2 */,
-/* 3 */,
-/* 4 */,
-/* 5 */,
-/* 6 */,
-/* 7 */,
-/* 8 */,
-/* 9 */,
-/* 10 */
-/*!****************************!*\
-  !*** node-fetch (ignored) ***!
-  \****************************/
-/*! no static exports found */
+(window["webpackJsonpGUI"] = window["webpackJsonpGUI"] || []).push([[12],{
+
+/***/ 2360:
 /***/ (function(module, exports) {
 
 /* (ignored) */
 
 /***/ }),
-/* 11 */
-/*!**********************!*\
-  !*** util (ignored) ***!
-  \**********************/
-/*! no static exports found */
+
+/***/ 2361:
 /***/ (function(module, exports) {
 
 /* (ignored) */
 
 /***/ }),
-/* 12 */
-/*!************************!*\
-  !*** crypto (ignored) ***!
-  \************************/
-/*! no static exports found */
+
+/***/ 2362:
 /***/ (function(module, exports) {
 
 /* (ignored) */
 
 /***/ }),
-/* 13 */
-/*!********************************!*\
-  !*** string_decoder (ignored) ***!
-  \********************************/
-/*! no static exports found */
+
+/***/ 2363:
 /***/ (function(module, exports) {
 
 /* (ignored) */
 
 /***/ }),
-/* 14 */
-/*!********************************!*\
-  !*** string_decoder (ignored) ***!
-  \********************************/
-/*! no static exports found */
+
+/***/ 2364:
 /***/ (function(module, exports) {
 
 /* (ignored) */
 
 /***/ }),
-/* 15 */
-/*!********************!*\
-  !*** fs (ignored) ***!
-  \********************/
-/*! no static exports found */
+
+/***/ 2365:
 /***/ (function(module, exports) {
 
 /* (ignored) */
 
 /***/ })
-]]);
+
+}]);
 //# sourceMappingURL=tfjs.js.map

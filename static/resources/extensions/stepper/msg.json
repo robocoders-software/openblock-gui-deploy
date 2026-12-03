@@ -1,0 +1,8 @@
+{
+    "STEPPER_CATEGORY": "Stepper",
+    "STEPPER_INIT": "init stepper %1 pins %2 %3 %4 %5 steps per turn %6",
+    "STEPPER_MODE_ULN2003": "ULN2003 (4 wires)",
+    "STEPPER_MODE_DRIVER": "STEP/DIR driver",
+    "STEPPER_MOVE": "stepper move %1 steps at %2 rpm",
+    "STEPPER_RELEASE": "stepper release"
+}

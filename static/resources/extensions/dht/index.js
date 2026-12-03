@@ -1,0 +1,30 @@
+const dht = formatMessage => ({
+    name: formatMessage({
+        id: 'dht.name',
+        default: 'DHT Sensor'
+    }),
+    extensionId: 'dht',
+    version: '1.0.0',
+    supportDevice: ['arduinoUno', 'arduinoNano', 'arduinoLeonardo', 'arduinoMega2560',
+        'arduinoEsp32', 'arduinoEsp8266', 'arduinoEsp32S3', 'arduinoUnoR4Minima',
+        'arduinoUnoR4Wifi', 'arduinoRaspberryPiPico', 'arduinoRaspberryPiPicoW', 'arduinoRaspberryPiPico2',
+        'arduinoRaspberryPiPico2W'],
+    author: 'ArthurZheng',
+    iconURL: `assets/dht.png`,
+    description: formatMessage({
+        id: 'dht.description',
+        default: 'DHT Temperature and humidity sensor module.'
+    }),
+    featured: true,
+    blocks: 'blocks.js',
+    generator: 'generator.js',
+    live: 'live.js',
+    toolbox: 'toolbox.js',
+    translations: 'translations.js',
+    library: 'lib',
+    official: true,
+    tags: ['sensor'],
+    helpLink: 'https://wiki.openblock.cc'
+});
+
+module.exports = dht;

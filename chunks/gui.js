@@ -1,14 +1,156 @@
 var GUI =
-(window["webpackJsonpGUI"] = window["webpackJsonpGUI"] || []).push([["gui"],{
+(window["webpackJsonpGUI"] = window["webpackJsonpGUI"] || []).push([[7],{
 
-/***/ "./node_modules/css-loader/index.js?!./node_modules/postcss-loader/src/index.js?!./src/components/home-screen/home-screen.css":
-/*!***********************************************************************************************************************************!*\
-  !*** ./node_modules/css-loader??ref--5-1!./node_modules/postcss-loader/src??postcss!./src/components/home-screen/home-screen.css ***!
-  \***********************************************************************************************************************************/
-/*! no static exports found */
+/***/ 1181:
 /***/ (function(module, exports, __webpack_require__) {
 
-exports = module.exports = __webpack_require__(/*! ../../../node_modules/css-loader/lib/css-base.js */ "./node_modules/css-loader/lib/css-base.js")(false);
+
+var content = __webpack_require__(1899);
+
+if(typeof content === 'string') content = [[module.i, content, '']];
+
+var transform;
+var insertInto;
+
+
+
+var options = {"hmr":true}
+
+options.transform = transform
+options.insertInto = undefined;
+
+var update = __webpack_require__(31)(content, options);
+
+if(content.locals) module.exports = content.locals;
+
+if(false) {}
+
+/***/ }),
+
+/***/ 1462:
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var es6_object_assign_auto__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1463);
+/* harmony import */ var es6_object_assign_auto__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(es6_object_assign_auto__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var core_js_fn_array_includes__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(1465);
+/* harmony import */ var core_js_fn_array_includes__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(core_js_fn_array_includes__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var core_js_fn_promise_finally__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(1477);
+/* harmony import */ var core_js_fn_promise_finally__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_fn_promise_finally__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var intl__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(1494);
+/* harmony import */ var intl__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(intl__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var regenerator_runtime_runtime__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(1497);
+/* harmony import */ var regenerator_runtime_runtime__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(regenerator_runtime_runtime__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(0);
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(146);
+/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var _lib_analytics__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(167);
+/* harmony import */ var _lib_app_state_hoc_jsx__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(330);
+/* harmony import */ var _components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(543);
+/* harmony import */ var _lib_supported_browser__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(544);
+/* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(1181);
+/* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(_index_css__WEBPACK_IMPORTED_MODULE_11__);
+// Polyfills
+
+
+
+ // For Safari 9
+
+ // Required by @babel/plugin-transform-async-to-generator
+
+
+
+
+
+
+
+
+Object(_lib_analytics__WEBPACK_IMPORTED_MODULE_7__[/* initialAnalytics */ "b"])(); // Register "base" page view
+
+_lib_analytics__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].send({
+  hitType: 'pageview',
+  page: '/community/web'
+});
+var appTarget = document.createElement('div');
+appTarget.className = _index_css__WEBPACK_IMPORTED_MODULE_11___default.a.app;
+document.body.appendChild(appTarget);
+
+if (Object(_lib_supported_browser__WEBPACK_IMPORTED_MODULE_10__[/* default */ "a"])()) {
+  // require needed here to avoid importing unsupported browser-crashing code
+  // at the top level
+  __webpack_require__(2350).default(appTarget);
+} else {
+  _components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__[/* default */ "a"].setAppElement(appTarget);
+  var WrappedBrowserModalComponent = Object(_lib_app_state_hoc_jsx__WEBPACK_IMPORTED_MODULE_8__[/* default */ "a"])(_components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__[/* default */ "a"], true
+  /* localesOnly */
+  );
+
+  var handleBack = function handleBack() {}; // eslint-disable-next-line react/jsx-no-bind
+
+
+  react_dom__WEBPACK_IMPORTED_MODULE_6___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_5___default.a.createElement(WrappedBrowserModalComponent, {
+    onBack: handleBack
+  }), appTarget);
+}
+
+/***/ }),
+
+/***/ 1496:
+/***/ (function(module, exports) {
+
+/* (ignored) */
+
+/***/ }),
+
+/***/ 185:
+/***/ (function(module, exports, __webpack_require__) {
+
+
+var content = __webpack_require__(2319);
+
+if(typeof content === 'string') content = [[module.i, content, '']];
+
+var transform;
+var insertInto;
+
+
+
+var options = {"hmr":true}
+
+options.transform = transform
+options.insertInto = undefined;
+
+var update = __webpack_require__(31)(content, options);
+
+if(content.locals) module.exports = content.locals;
+
+if(false) {}
+
+/***/ }),
+
+/***/ 1899:
+/***/ (function(module, exports, __webpack_require__) {
+
+exports = module.exports = __webpack_require__(30)(false);
+// imports
+
+
+// module
+exports.push([module.i, "html,\nbody,\n.index_app_3Qs6X {\n    /* probably unecessary, transitional until layout is refactored */\n    width: 100%; \n    height: 100%;\n    margin: 0;\n\n    /* Setting min height/width makes the UI scroll below those sizes */\n    min-width: 1024px;\n    min-height: 640px; /* Min height to fit sprite/backdrop button */\n}\n\n/* @todo: move globally? Safe / side FX, for blocks particularly? */\n\n* { -webkit-box-sizing: border-box; box-sizing: border-box; }\n", ""]);
+
+// exports
+exports.locals = {
+	"app": "index_app_3Qs6X"
+};
+
+/***/ }),
+
+/***/ 2319:
+/***/ (function(module, exports, __webpack_require__) {
+
+exports = module.exports = __webpack_require__(30)(false);
 // imports
 
 
@@ -40,72 +182,54 @@ exports.locals = {
 
 /***/ }),
 
-/***/ "./node_modules/css-loader/index.js?!./node_modules/postcss-loader/src/index.js?!./src/playground/index.css":
-/*!*****************************************************************************************************************!*\
-  !*** ./node_modules/css-loader??ref--5-1!./node_modules/postcss-loader/src??postcss!./src/playground/index.css ***!
-  \*****************************************************************************************************************/
-/*! no static exports found */
-/***/ (function(module, exports, __webpack_require__) {
-
-exports = module.exports = __webpack_require__(/*! ../../node_modules/css-loader/lib/css-base.js */ "./node_modules/css-loader/lib/css-base.js")(false);
-// imports
-
-
-// module
-exports.push([module.i, "html,\nbody,\n.index_app_3Qs6X {\n    /* probably unecessary, transitional until layout is refactored */\n    width: 100%; \n    height: 100%;\n    margin: 0;\n\n    /* Setting min height/width makes the UI scroll below those sizes */\n    min-width: 1024px;\n    min-height: 640px; /* Min height to fit sprite/backdrop button */\n}\n\n/* @todo: move globally? Safe / side FX, for blocks particularly? */\n\n* { -webkit-box-sizing: border-box; box-sizing: border-box; }\n", ""]);
-
-// exports
-exports.locals = {
-	"app": "index_app_3Qs6X"
-};
-
-/***/ }),
-
-/***/ "./src/components/home-screen/home-screen.css":
-/*!****************************************************!*\
-  !*** ./src/components/home-screen/home-screen.css ***!
-  \****************************************************/
-/*! no static exports found */
-/***/ (function(module, exports, __webpack_require__) {
-
-
-var content = __webpack_require__(/*! !../../../node_modules/css-loader??ref--5-1!../../../node_modules/postcss-loader/src??postcss!./home-screen.css */ "./node_modules/css-loader/index.js?!./node_modules/postcss-loader/src/index.js?!./src/components/home-screen/home-screen.css");
-
-if(typeof content === 'string') content = [[module.i, content, '']];
-
-var transform;
-var insertInto;
-
-
-
-var options = {"hmr":true}
-
-options.transform = transform
-options.insertInto = undefined;
-
-var update = __webpack_require__(/*! ../../../node_modules/style-loader/lib/addStyles.js */ "./node_modules/style-loader/lib/addStyles.js")(content, options);
-
-if(content.locals) module.exports = content.locals;
-
-if(false) {}
-
-/***/ }),
-
-/***/ "./src/components/home-screen/home-screen.jsx":
-/*!****************************************************!*\
-  !*** ./src/components/home-screen/home-screen.jsx ***!
-  \****************************************************/
-/*! exports provided: default */
+/***/ 2350:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
+// ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _home_screen_css__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./home-screen.css */ "./src/components/home-screen/home-screen.css");
-/* harmony import */ var _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_home_screen_css__WEBPACK_IMPORTED_MODULE_2__);
+
+// EXTERNAL MODULE: ./node_modules/react/index.js
+var react = __webpack_require__(0);
+var react_default = /*#__PURE__*/__webpack_require__.n(react);
+
+// EXTERNAL MODULE: ./node_modules/react-dom/index.js
+var react_dom = __webpack_require__(146);
+var react_dom_default = /*#__PURE__*/__webpack_require__.n(react_dom);
+
+// EXTERNAL MODULE: ./node_modules/prop-types/index.js
+var prop_types = __webpack_require__(1);
+var prop_types_default = /*#__PURE__*/__webpack_require__.n(prop_types);
+
+// EXTERNAL MODULE: ./node_modules/redux/es/index.js + 6 modules
+var es = __webpack_require__(113);
+
+// EXTERNAL MODULE: ./node_modules/react-intl/lib/index.es.js + 1 modules
+var index_es = __webpack_require__(5);
+
+// EXTERNAL MODULE: ./src/lib/app-state-hoc.jsx + 1 modules
+var app_state_hoc = __webpack_require__(330);
+
+// EXTERNAL MODULE: ./src/containers/gui.jsx + 300 modules
+var gui = __webpack_require__(352);
+
+// EXTERNAL MODULE: ./src/lib/hash-parser-hoc.jsx
+var hash_parser_hoc = __webpack_require__(396);
+
+// EXTERNAL MODULE: ./src/lib/log.js
+var log = __webpack_require__(84);
+
+// EXTERNAL MODULE: ./src/lib/message-box.js
+var message_box = __webpack_require__(247);
+
+// EXTERNAL MODULE: ./src/lib/app-dialog-service.js + 1 modules
+var app_dialog_service = __webpack_require__(253);
+
+// EXTERNAL MODULE: ./src/components/home-screen/home-screen.css
+var home_screen = __webpack_require__(185);
+var home_screen_default = /*#__PURE__*/__webpack_require__.n(home_screen);
+
+// CONCATENATED MODULE: ./src/components/home-screen/home-screen.jsx
 function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
 
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -123,47 +247,47 @@ function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 
 /* ─── Inline SVG icons ───────────────────────────── */
 
-var BlocksIcon = function BlocksIcon() {
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("svg", {
+var home_screen_BlocksIcon = function BlocksIcon() {
+  return /*#__PURE__*/react_default.a.createElement("svg", {
     viewBox: "0 0 64 64",
     fill: "none",
     xmlns: "http://www.w3.org/2000/svg"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }, /*#__PURE__*/react_default.a.createElement("rect", {
     x: "4",
     y: "28",
     width: "24",
     height: "16",
     rx: "4",
     fill: "#FF8C42"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "4",
     y: "28",
     width: "10",
     height: "6",
     rx: "2",
     fill: "#FF6B00"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "36",
     y: "16",
     width: "24",
     height: "16",
     rx: "4",
     fill: "#004AAD"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "36",
     y: "16",
     width: "10",
     height: "6",
     rx: "2",
     fill: "#003A8C"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "20",
     y: "40",
     width: "24",
     height: "16",
     rx: "4",
     fill: "#003A8C"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "20",
     y: "40",
     width: "10",
@@ -173,62 +297,62 @@ var BlocksIcon = function BlocksIcon() {
   }));
 };
 
-var AIIcon = function AIIcon() {
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("svg", {
+var home_screen_AIIcon = function AIIcon() {
+  return /*#__PURE__*/react_default.a.createElement("svg", {
     viewBox: "0 0 64 64",
     fill: "none",
     xmlns: "http://www.w3.org/2000/svg"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("ellipse", {
+  }, /*#__PURE__*/react_default.a.createElement("ellipse", {
     cx: "24",
     cy: "28",
     rx: "16",
     ry: "18",
     fill: "#004AAD",
     opacity: "0.85"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("ellipse", {
+  }), /*#__PURE__*/react_default.a.createElement("ellipse", {
     cx: "40",
     cy: "28",
     rx: "16",
     ry: "18",
     fill: "#003A8C",
     opacity: "0.85"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("ellipse", {
+  }), /*#__PURE__*/react_default.a.createElement("ellipse", {
     cx: "32",
     cy: "28",
     rx: "8",
     ry: "18",
     fill: "#4D8FD6"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("circle", {
+  }), /*#__PURE__*/react_default.a.createElement("circle", {
     cx: "18",
     cy: "22",
     r: "3",
     fill: "white",
     opacity: "0.9"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("circle", {
+  }), /*#__PURE__*/react_default.a.createElement("circle", {
     cx: "26",
     cy: "32",
     r: "3",
     fill: "white",
     opacity: "0.9"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("circle", {
+  }), /*#__PURE__*/react_default.a.createElement("circle", {
     cx: "38",
     cy: "22",
     r: "3",
     fill: "white",
     opacity: "0.9"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("circle", {
+  }), /*#__PURE__*/react_default.a.createElement("circle", {
     cx: "46",
     cy: "32",
     r: "3",
     fill: "white",
     opacity: "0.9"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("circle", {
+  }), /*#__PURE__*/react_default.a.createElement("circle", {
     cx: "32",
     cy: "18",
     r: "3",
     fill: "white",
     opacity: "0.9"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("line", {
+  }), /*#__PURE__*/react_default.a.createElement("line", {
     x1: "18",
     y1: "22",
     x2: "26",
@@ -236,7 +360,7 @@ var AIIcon = function AIIcon() {
     stroke: "white",
     strokeWidth: "1.5",
     opacity: "0.55"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("line", {
+  }), /*#__PURE__*/react_default.a.createElement("line", {
     x1: "26",
     y1: "32",
     x2: "38",
@@ -244,7 +368,7 @@ var AIIcon = function AIIcon() {
     stroke: "white",
     strokeWidth: "1.5",
     opacity: "0.55"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("line", {
+  }), /*#__PURE__*/react_default.a.createElement("line", {
     x1: "38",
     y1: "22",
     x2: "46",
@@ -252,7 +376,7 @@ var AIIcon = function AIIcon() {
     stroke: "white",
     strokeWidth: "1.5",
     opacity: "0.55"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("line", {
+  }), /*#__PURE__*/react_default.a.createElement("line", {
     x1: "18",
     y1: "22",
     x2: "32",
@@ -260,7 +384,7 @@ var AIIcon = function AIIcon() {
     stroke: "white",
     strokeWidth: "1.5",
     opacity: "0.55"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("line", {
+  }), /*#__PURE__*/react_default.a.createElement("line", {
     x1: "32",
     y1: "18",
     x2: "46",
@@ -268,7 +392,7 @@ var AIIcon = function AIIcon() {
     stroke: "white",
     strokeWidth: "1.5",
     opacity: "0.55"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("line", {
+  }), /*#__PURE__*/react_default.a.createElement("line", {
     x1: "28",
     y1: "46",
     x2: "36",
@@ -276,7 +400,7 @@ var AIIcon = function AIIcon() {
     stroke: "#FF8C1A",
     strokeWidth: "2",
     strokeLinecap: "round"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("line", {
+  }), /*#__PURE__*/react_default.a.createElement("line", {
     x1: "22",
     y1: "50",
     x2: "42",
@@ -284,7 +408,7 @@ var AIIcon = function AIIcon() {
     stroke: "#FF8C1A",
     strokeWidth: "2",
     strokeLinecap: "round"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("line", {
+  }), /*#__PURE__*/react_default.a.createElement("line", {
     x1: "28",
     y1: "46",
     x2: "22",
@@ -292,7 +416,7 @@ var AIIcon = function AIIcon() {
     stroke: "#FF8C1A",
     strokeWidth: "2",
     strokeLinecap: "round"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("line", {
+  }), /*#__PURE__*/react_default.a.createElement("line", {
     x1: "36",
     y1: "46",
     x2: "42",
@@ -303,19 +427,19 @@ var AIIcon = function AIIcon() {
   }));
 };
 
-var RoboticsIcon = function RoboticsIcon() {
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("svg", {
+var home_screen_RoboticsIcon = function RoboticsIcon() {
+  return /*#__PURE__*/react_default.a.createElement("svg", {
     viewBox: "0 0 64 64",
     fill: "none",
     xmlns: "http://www.w3.org/2000/svg"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }, /*#__PURE__*/react_default.a.createElement("rect", {
     x: "18",
     y: "10",
     width: "28",
     height: "22",
     rx: "5",
     fill: "#004AAD"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("line", {
+  }), /*#__PURE__*/react_default.a.createElement("line", {
     x1: "32",
     y1: "10",
     x2: "32",
@@ -323,50 +447,50 @@ var RoboticsIcon = function RoboticsIcon() {
     stroke: "#003A8C",
     strokeWidth: "2.5",
     strokeLinecap: "round"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("circle", {
+  }), /*#__PURE__*/react_default.a.createElement("circle", {
     cx: "32",
     cy: "3",
     r: "2.5",
     fill: "#FF8C42"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "23",
     y: "17",
     width: "7",
     height: "5",
     rx: "2",
     fill: "white"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "34",
     y: "17",
     width: "7",
     height: "5",
     rx: "2",
     fill: "white"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("circle", {
+  }), /*#__PURE__*/react_default.a.createElement("circle", {
     cx: "26.5",
     cy: "19.5",
     r: "2",
     fill: "#004AAD"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("circle", {
+  }), /*#__PURE__*/react_default.a.createElement("circle", {
     cx: "37.5",
     cy: "19.5",
     r: "2",
     fill: "#004AAD"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "25",
     y: "26",
     width: "14",
     height: "3",
     rx: "1.5",
     fill: "#4D8FD6"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "20",
     y: "34",
     width: "24",
     height: "18",
     rx: "4",
     fill: "#003A8C"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "25",
     y: "38",
     width: "14",
@@ -374,38 +498,38 @@ var RoboticsIcon = function RoboticsIcon() {
     rx: "2",
     fill: "#4D8FD6",
     opacity: "0.5"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("circle", {
+  }), /*#__PURE__*/react_default.a.createElement("circle", {
     cx: "29",
     cy: "42.5",
     r: "1.5",
     fill: "#FF8C42"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("circle", {
+  }), /*#__PURE__*/react_default.a.createElement("circle", {
     cx: "35",
     cy: "42.5",
     r: "1.5",
     fill: "#0FBD8C"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "8",
     y: "35",
     width: "10",
     height: "5",
     rx: "2.5",
     fill: "#004AAD"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "46",
     y: "35",
     width: "10",
     height: "5",
     rx: "2.5",
     fill: "#004AAD"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "22",
     y: "53",
     width: "8",
     height: "7",
     rx: "2",
     fill: "#003A8C"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("rect", {
+  }), /*#__PURE__*/react_default.a.createElement("rect", {
     x: "34",
     y: "53",
     width: "8",
@@ -424,7 +548,7 @@ var TOP_SECTIONS = [{
     title: 'Blocks',
     description: 'Code with playful puzzle-shaped blocks',
     age: 'Ages 7+',
-    icon: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(BlocksIcon, null)
+    icon: /*#__PURE__*/react_default.a.createElement(home_screen_BlocksIcon, null)
   }]
 }, {
   title: 'Robotics',
@@ -433,7 +557,7 @@ var TOP_SECTIONS = [{
     title: 'Robotics',
     description: 'Program and control real robots & microcontrollers — Arduino, Raspberry Pi, ESP32 and more',
     age: 'Ages 10+',
-    icon: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(RoboticsIcon, null)
+    icon: /*#__PURE__*/react_default.a.createElement(home_screen_RoboticsIcon, null)
   }]
 }];
 var BOTTOM_SECTIONS = [{
@@ -443,18 +567,18 @@ var BOTTOM_SECTIONS = [{
     title: 'AI & ML',
     description: 'Train custom AI models to recognise images, text & sounds — then use them in your projects',
     age: 'Ages 10+',
-    icon: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(AIIcon, null)
+    icon: /*#__PURE__*/react_default.a.createElement(home_screen_AIIcon, null)
   }]
 }];
 /* ─── ModeCard ───────────────────────────────────── */
 
-var ModeCard = function ModeCard(_ref) {
+var home_screen_ModeCard = function ModeCard(_ref) {
   var mode = _ref.mode,
       _onClick = _ref.onClick,
       isLoading = _ref.isLoading,
       isDisabled = _ref.isDisabled;
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    className: [_home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.modeCard, isLoading ? _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.modeCardLoading : '', isDisabled ? _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.modeCardDisabled : ''].join(' '),
+  return /*#__PURE__*/react_default.a.createElement("div", {
+    className: [home_screen_default.a.modeCard, isLoading ? home_screen_default.a.modeCardLoading : '', isDisabled ? home_screen_default.a.modeCardDisabled : ''].join(' '),
     onClick: function onClick() {
       return !isDisabled && !isLoading && _onClick(mode.id);
     },
@@ -464,45 +588,45 @@ var ModeCard = function ModeCard(_ref) {
       return e.key === 'Enter' && !isDisabled && !isLoading && _onClick(mode.id);
     },
     "aria-disabled": isDisabled || isLoading
-  }, mode.age && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.ageBadge
-  }, mode.age), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.modeIcon
-  }, mode.icon), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.modeTitle
-  }, mode.title), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.modeDescription
-  }, mode.description), isLoading && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.loadingOverlay
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.spinner
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.loadingLabel
+  }, mode.age && /*#__PURE__*/react_default.a.createElement("span", {
+    className: home_screen_default.a.ageBadge
+  }, mode.age), /*#__PURE__*/react_default.a.createElement("div", {
+    className: home_screen_default.a.modeIcon
+  }, mode.icon), /*#__PURE__*/react_default.a.createElement("p", {
+    className: home_screen_default.a.modeTitle
+  }, mode.title), /*#__PURE__*/react_default.a.createElement("p", {
+    className: home_screen_default.a.modeDescription
+  }, mode.description), isLoading && /*#__PURE__*/react_default.a.createElement("div", {
+    className: home_screen_default.a.loadingOverlay
+  }, /*#__PURE__*/react_default.a.createElement("div", {
+    className: home_screen_default.a.spinner
+  }), /*#__PURE__*/react_default.a.createElement("span", {
+    className: home_screen_default.a.loadingLabel
   }, "Loading\u2026")));
 };
 
-ModeCard.propTypes = {
-  mode: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
-    id: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
-    title: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
-    description: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
-    age: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string,
-    icon: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.node
+home_screen_ModeCard.propTypes = {
+  mode: prop_types_default.a.shape({
+    id: prop_types_default.a.string.isRequired,
+    title: prop_types_default.a.string.isRequired,
+    description: prop_types_default.a.string.isRequired,
+    age: prop_types_default.a.string,
+    icon: prop_types_default.a.node
   }).isRequired,
-  onClick: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired,
-  isLoading: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.bool,
-  isDisabled: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.bool
+  onClick: prop_types_default.a.func.isRequired,
+  isLoading: prop_types_default.a.bool,
+  isDisabled: prop_types_default.a.bool
 };
-ModeCard.defaultProps = {
+home_screen_ModeCard.defaultProps = {
   isLoading: false,
   isDisabled: false
 };
 /* ─── HomeScreen ─────────────────────────────────── */
 
-var HomeScreen = function HomeScreen(_ref2) {
+var home_screen_HomeScreen = function HomeScreen(_ref2) {
   var onSelectMode = _ref2.onSelectMode;
 
-  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(null),
+  var _useState = Object(react["useState"])(null),
       _useState2 = _slicedToArray(_useState, 2),
       loadingId = _useState2[0],
       setLoadingId = _useState2[1];
@@ -530,26 +654,26 @@ var HomeScreen = function HomeScreen(_ref2) {
     setTimeout(navigate, 300);
   };
 
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.homeWrapper
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.card
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.heading
-  }, "What would you like to do?"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.topRow
+  return /*#__PURE__*/react_default.a.createElement("div", {
+    className: home_screen_default.a.homeWrapper
+  }, /*#__PURE__*/react_default.a.createElement("div", {
+    className: home_screen_default.a.card
+  }, /*#__PURE__*/react_default.a.createElement("h1", {
+    className: home_screen_default.a.heading
+  }, "What would you like to do?"), /*#__PURE__*/react_default.a.createElement("div", {
+    className: home_screen_default.a.topRow
   }, TOP_SECTIONS.map(function (_ref3) {
     var title = _ref3.title,
         cards = _ref3.cards;
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+    return /*#__PURE__*/react_default.a.createElement("div", {
       key: title,
-      className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.section
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", {
-      className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.sectionTitle
-    }, title), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-      className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.modeGrid
+      className: home_screen_default.a.section
+    }, /*#__PURE__*/react_default.a.createElement("h2", {
+      className: home_screen_default.a.sectionTitle
+    }, title), /*#__PURE__*/react_default.a.createElement("div", {
+      className: home_screen_default.a.modeGrid
     }, cards.map(function (m) {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(ModeCard, {
+      return /*#__PURE__*/react_default.a.createElement(home_screen_ModeCard, {
         key: m.id,
         mode: m,
         onClick: handleSelect,
@@ -560,15 +684,15 @@ var HomeScreen = function HomeScreen(_ref2) {
   })), BOTTOM_SECTIONS.map(function (_ref4) {
     var title = _ref4.title,
         cards = _ref4.cards;
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+    return /*#__PURE__*/react_default.a.createElement("div", {
       key: title,
-      className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.section
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", {
-      className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.sectionTitle
-    }, title), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-      className: _home_screen_css__WEBPACK_IMPORTED_MODULE_2___default.a.modeGrid
+      className: home_screen_default.a.section
+    }, /*#__PURE__*/react_default.a.createElement("h2", {
+      className: home_screen_default.a.sectionTitle
+    }, title), /*#__PURE__*/react_default.a.createElement("div", {
+      className: home_screen_default.a.modeGrid
     }, cards.map(function (m) {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(ModeCard, {
+      return /*#__PURE__*/react_default.a.createElement(home_screen_ModeCard, {
         key: m.id,
         mode: m,
         onClick: handleSelect,
@@ -579,156 +703,27 @@ var HomeScreen = function HomeScreen(_ref2) {
   })));
 };
 
-HomeScreen.propTypes = {
-  onSelectMode: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired
+home_screen_HomeScreen.propTypes = {
+  onSelectMode: prop_types_default.a.func.isRequired
 };
-/* harmony default export */ __webpack_exports__["default"] = (HomeScreen);
+/* harmony default export */ var home_screen_home_screen = (home_screen_HomeScreen);
+// EXTERNAL MODULE: ../openblock-desktop/package.json
+var openblock_desktop_package = __webpack_require__(777);
 
-/***/ }),
-
-/***/ "./src/playground/index.css":
-/*!**********************************!*\
-  !*** ./src/playground/index.css ***!
-  \**********************************/
-/*! no static exports found */
-/***/ (function(module, exports, __webpack_require__) {
-
-
-var content = __webpack_require__(/*! !../../node_modules/css-loader??ref--5-1!../../node_modules/postcss-loader/src??postcss!./index.css */ "./node_modules/css-loader/index.js?!./node_modules/postcss-loader/src/index.js?!./src/playground/index.css");
-
-if(typeof content === 'string') content = [[module.i, content, '']];
-
-var transform;
-var insertInto;
-
-
-
-var options = {"hmr":true}
-
-options.transform = transform
-options.insertInto = undefined;
-
-var update = __webpack_require__(/*! ../../node_modules/style-loader/lib/addStyles.js */ "./node_modules/style-loader/lib/addStyles.js")(content, options);
-
-if(content.locals) module.exports = content.locals;
-
-if(false) {}
-
-/***/ }),
-
-/***/ "./src/playground/index.jsx":
-/*!**********************************!*\
-  !*** ./src/playground/index.jsx ***!
-  \**********************************/
-/*! no exports provided */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var es6_object_assign_auto__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! es6-object-assign/auto */ "./node_modules/es6-object-assign/auto.js");
-/* harmony import */ var es6_object_assign_auto__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(es6_object_assign_auto__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var core_js_fn_array_includes__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! core-js/fn/array/includes */ "./node_modules/core-js/fn/array/includes.js");
-/* harmony import */ var core_js_fn_array_includes__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(core_js_fn_array_includes__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var core_js_fn_promise_finally__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! core-js/fn/promise/finally */ "./node_modules/core-js/fn/promise/finally.js");
-/* harmony import */ var core_js_fn_promise_finally__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_fn_promise_finally__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var intl__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! intl */ "./node_modules/intl/index.js");
-/* harmony import */ var intl__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(intl__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */ var regenerator_runtime_runtime__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! regenerator-runtime/runtime */ "./node_modules/regenerator-runtime/runtime.js");
-/* harmony import */ var regenerator_runtime_runtime__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(regenerator_runtime_runtime__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! react-dom */ "./node_modules/react-dom/index.js");
-/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var _lib_analytics__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../lib/analytics */ "./src/lib/analytics.js");
-/* harmony import */ var _lib_app_state_hoc_jsx__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../lib/app-state-hoc.jsx */ "./src/lib/app-state-hoc.jsx");
-/* harmony import */ var _components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../components/browser-modal/browser-modal.jsx */ "./src/components/browser-modal/browser-modal.jsx");
-/* harmony import */ var _lib_supported_browser__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../lib/supported-browser */ "./src/lib/supported-browser.js");
-/* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./index.css */ "./src/playground/index.css");
-/* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(_index_css__WEBPACK_IMPORTED_MODULE_11__);
-// Polyfills
-
-
-
- // For Safari 9
-
- // Required by @babel/plugin-transform-async-to-generator
-
-
-
-
-
-
-
-
-Object(_lib_analytics__WEBPACK_IMPORTED_MODULE_7__["initialAnalytics"])(); // Register "base" page view
-
-_lib_analytics__WEBPACK_IMPORTED_MODULE_7__["default"].send({
-  hitType: 'pageview',
-  page: '/community/web'
-});
-var appTarget = document.createElement('div');
-appTarget.className = _index_css__WEBPACK_IMPORTED_MODULE_11___default.a.app;
-document.body.appendChild(appTarget);
-
-if (Object(_lib_supported_browser__WEBPACK_IMPORTED_MODULE_10__["default"])()) {
-  // require needed here to avoid importing unsupported browser-crashing code
-  // at the top level
-  __webpack_require__(/*! ./render-gui.jsx */ "./src/playground/render-gui.jsx").default(appTarget);
-} else {
-  _components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__["default"].setAppElement(appTarget);
-  var WrappedBrowserModalComponent = Object(_lib_app_state_hoc_jsx__WEBPACK_IMPORTED_MODULE_8__["default"])(_components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__["default"], true
-  /* localesOnly */
-  );
-
-  var handleBack = function handleBack() {}; // eslint-disable-next-line react/jsx-no-bind
-
-
-  react_dom__WEBPACK_IMPORTED_MODULE_6___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_5___default.a.createElement(WrappedBrowserModalComponent, {
-    onBack: handleBack
-  }), appTarget);
-}
-
-/***/ }),
-
-/***/ "./src/playground/render-gui.jsx":
-/*!***************************************!*\
-  !*** ./src/playground/render-gui.jsx ***!
-  \***************************************/
-/*! exports provided: default */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react-dom */ "./node_modules/react-dom/index.js");
-/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var redux__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! redux */ "./node_modules/redux/es/index.js");
-/* harmony import */ var react_intl__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! react-intl */ "./node_modules/react-intl/lib/index.es.js");
-/* harmony import */ var _lib_app_state_hoc_jsx__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../lib/app-state-hoc.jsx */ "./src/lib/app-state-hoc.jsx");
-/* harmony import */ var _containers_gui_jsx__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../containers/gui.jsx */ "./src/containers/gui.jsx");
-/* harmony import */ var _lib_hash_parser_hoc_jsx__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../lib/hash-parser-hoc.jsx */ "./src/lib/hash-parser-hoc.jsx");
-/* harmony import */ var _lib_log_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../lib/log.js */ "./src/lib/log.js");
-/* harmony import */ var _lib_message_box_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../lib/message-box.js */ "./src/lib/message-box.js");
-/* harmony import */ var _lib_app_dialog_service_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../lib/app-dialog-service.js */ "./src/lib/app-dialog-service.js");
-/* harmony import */ var _components_home_screen_home_screen_jsx__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../components/home-screen/home-screen.jsx */ "./src/components/home-screen/home-screen.jsx");
+// CONCATENATED MODULE: ./src/playground/render-gui.jsx
 function _typeof(obj) { "@babel/helpers - typeof"; if (typeof Symbol === "function" && typeof Symbol.iterator === "symbol") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }; } return _typeof(obj); }
 
-function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function render_gui_slicedToArray(arr, i) { return render_gui_arrayWithHoles(arr) || render_gui_iterableToArrayLimit(arr, i) || render_gui_unsupportedIterableToArray(arr, i) || render_gui_nonIterableRest(); }
 
-function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function render_gui_nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 
-function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function render_gui_unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return render_gui_arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return render_gui_arrayLikeToArray(o, minLen); }
 
-function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
+function render_gui_arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
 
-function _iterableToArrayLimit(arr, i) { var _i = arr == null ? null : typeof Symbol !== "undefined" && arr[Symbol.iterator] || arr["@@iterator"]; if (_i == null) return; var _arr = []; var _n = true; var _d = false; var _s, _e; try { for (_i = _i.call(arr); !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"] != null) _i["return"](); } finally { if (_d) throw _e; } } return _arr; }
+function render_gui_iterableToArrayLimit(arr, i) { var _i = arr == null ? null : typeof Symbol !== "undefined" && arr[Symbol.iterator] || arr["@@iterator"]; if (_i == null) return; var _arr = []; var _n = true; var _d = false; var _s, _e; try { for (_i = _i.call(arr); !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"] != null) _i["return"](); } finally { if (_d) throw _e; } } return _arr; }
 
-function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
-
-
+function render_gui_arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 
 
 
@@ -738,6 +733,10 @@ function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 
 
 
+
+
+
+ // Same name/version the desktop app's About window shows, so the two stay in sync.
 
 
 /* Mirrors desktop's app.jsx mode switcher: a Home screen that picks Blocks / Robotics /
@@ -756,22 +755,22 @@ function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
    menu-bar has mounted — so the pending event is held until then. On later visits the
    editor is already mounted and ready, so it dispatches immediately. */
 
-var PlaygroundApp = function PlaygroundApp(_ref) {
+var render_gui_PlaygroundApp = function PlaygroundApp(_ref) {
   var guiElement = _ref.guiElement;
 
-  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])('home'),
-      _useState2 = _slicedToArray(_useState, 2),
+  var _useState = Object(react["useState"])('home'),
+      _useState2 = render_gui_slicedToArray(_useState, 2),
       mode = _useState2[0],
       setMode = _useState2[1]; // 'home' | 'editor'
 
 
-  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
-      _useState4 = _slicedToArray(_useState3, 2),
+  var _useState3 = Object(react["useState"])(false),
+      _useState4 = render_gui_slicedToArray(_useState3, 2),
       guiMounted = _useState4[0],
       setGuiMounted = _useState4[1];
 
-  var guiReadyRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
-  var pendingEventRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
+  var guiReadyRef = Object(react["useRef"])(false);
+  var pendingEventRef = Object(react["useRef"])(null);
 
   var dispatchPendingEvent = function dispatchPendingEvent() {
     if (!pendingEventRef.current) return;
@@ -796,7 +795,7 @@ var PlaygroundApp = function PlaygroundApp(_ref) {
   // (same fix desktop's app.jsx uses).
 
 
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+  Object(react["useEffect"])(function () {
     if (!guiMounted || mode !== 'editor') return;
     if (guiReadyRef.current) dispatchPendingEvent();
     var raf1 = requestAnimationFrame(function () {
@@ -820,15 +819,15 @@ var PlaygroundApp = function PlaygroundApp(_ref) {
     setMode('editor');
   };
 
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, mode === 'home' && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_home_screen_home_screen_jsx__WEBPACK_IMPORTED_MODULE_11__["default"], {
+  return /*#__PURE__*/react_default.a.createElement(react_default.a.Fragment, null, mode === 'home' && /*#__PURE__*/react_default.a.createElement(home_screen_home_screen, {
     onSelectMode: handleSelectMode
-  }), guiMounted && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+  }), guiMounted && /*#__PURE__*/react_default.a.createElement("div", {
     style: {
       display: mode === 'editor' ? 'block' : 'none',
       width: '100%',
       height: '100%'
     }
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.cloneElement(guiElement, {
+  }, /*#__PURE__*/react_default.a.cloneElement(guiElement, {
     onGoHome: function onGoHome() {
       return setMode('home');
     },
@@ -836,79 +835,106 @@ var PlaygroundApp = function PlaygroundApp(_ref) {
   })));
 };
 
-PlaygroundApp.propTypes = {
-  guiElement: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.node.isRequired
+render_gui_PlaygroundApp.propTypes = {
+  guiElement: prop_types_default.a.node.isRequired
 };
 
-var onClickCheckUpdate = function onClickCheckUpdate() {
-  Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('User click check update');
+var render_gui_onClickCheckUpdate = function onClickCheckUpdate() {
+  Object(log["a" /* default */])('User click check update');
 };
 
-var onClickUpdate = function onClickUpdate() {
-  Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('User click update');
+var render_gui_onClickUpdate = function onClickUpdate() {
+  Object(log["a" /* default */])('User click update');
 };
 
-var onAbortUpdate = function onAbortUpdate() {
-  Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('User click abort update');
+var render_gui_onAbortUpdate = function onAbortUpdate() {
+  Object(log["a" /* default */])('User click abort update');
 };
 
-var onClickClearCache = function onClickClearCache() {
-  Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('User click clear cahce');
+var render_gui_onClickClearCache = function onClickClearCache() {
+  Object(log["a" /* default */])('User click clear cahce');
 };
 
-var onClickInstallDriver = function onClickInstallDriver() {
-  Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('User click install driver');
+var render_gui_onClickInstallDriver = function onClickInstallDriver() {
+  Object(log["a" /* default */])('User click install driver');
 };
 
-var handleTelemetryModalCancel = function handleTelemetryModalCancel() {
-  Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('User canceled telemetry modal');
+var render_gui_handleTelemetryModalCancel = function handleTelemetryModalCancel() {
+  Object(log["a" /* default */])('User canceled telemetry modal');
 };
 
-var handleTelemetryModalOptIn = function handleTelemetryModalOptIn() {
-  Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('User opted into telemetry');
+var render_gui_handleTelemetryModalOptIn = function handleTelemetryModalOptIn() {
+  Object(log["a" /* default */])('User opted into telemetry');
 };
 
-var handleTelemetryModalOptOut = function handleTelemetryModalOptOut() {
-  Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('User opted out of telemetry');
+var render_gui_handleTelemetryModalOptOut = function handleTelemetryModalOptOut() {
+  Object(log["a" /* default */])('User opted out of telemetry');
 };
+/* Website settings (gear) menu. Desktop's other items (Check Update, Clear Cache,
+   Install Driver, Device Permissions, License, Activation) control the installed app
+   or the operating system, which a website can't do. */
 
-var onClickAbout = [{
-  title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+
+var webAboutMenu = [{
+  title: /*#__PURE__*/react_default.a.createElement(index_es["a" /* FormattedMessage */], {
     defaultMessage: "About",
     id: "gui.desktopMenuBar.about"
   }),
   onClick: function onClick() {
-    return Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('About');
+    return Object(app_dialog_service["a" /* default */])({
+      type: 'info',
+      title: 'About',
+      message: openblock_desktop_package["a" /* productName */],
+      detail: "Version ".concat(openblock_desktop_package["b" /* version */], " \xB7 \xA9 YugMinds Private Limited"),
+      buttons: ['OK']
+    });
   }
 }, {
-  title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
-    defaultMessage: "License",
-    id: "gui.desktopMenuBar.license"
-  }),
-  onClick: function onClick() {
-    return Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('License');
-  }
-}, {
-  title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+  title: /*#__PURE__*/react_default.a.createElement(index_es["a" /* FormattedMessage */], {
     defaultMessage: "Privacy policy",
     id: "gui.menuBar.privacyPolicy"
   }),
   onClick: function onClick() {
-    return Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('Privacy Policy');
+    return window.open('https://yugminds.com/privacy', '_blank', 'noopener');
+  }
+}];
+var onClickAbout = [{
+  title: /*#__PURE__*/react_default.a.createElement(index_es["a" /* FormattedMessage */], {
+    defaultMessage: "About",
+    id: "gui.desktopMenuBar.about"
+  }),
+  onClick: function onClick() {
+    return Object(log["a" /* default */])('About');
   }
 }, {
-  title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+  title: /*#__PURE__*/react_default.a.createElement(index_es["a" /* FormattedMessage */], {
+    defaultMessage: "License",
+    id: "gui.desktopMenuBar.license"
+  }),
+  onClick: function onClick() {
+    return Object(log["a" /* default */])('License');
+  }
+}, {
+  title: /*#__PURE__*/react_default.a.createElement(index_es["a" /* FormattedMessage */], {
+    defaultMessage: "Privacy policy",
+    id: "gui.menuBar.privacyPolicy"
+  }),
+  onClick: function onClick() {
+    return Object(log["a" /* default */])('Privacy Policy');
+  }
+}, {
+  title: /*#__PURE__*/react_default.a.createElement(index_es["a" /* FormattedMessage */], {
     defaultMessage: "Data settings",
     id: "gui.menuBar.dataSettings"
   }),
   onClick: function onClick() {
-    return Object(_lib_log_js__WEBPACK_IMPORTED_MODULE_8__["default"])('Data Settings');
+    return Object(log["a" /* default */])('Data Settings');
   }
 }];
 
-var handleShowMessageBox = function handleShowMessageBox(type, message) {
-  if (type === _lib_message_box_js__WEBPACK_IMPORTED_MODULE_9__["default"].confirm) {
-    return Object(_lib_app_dialog_service_js__WEBPACK_IMPORTED_MODULE_10__["default"])({
+var render_gui_handleShowMessageBox = function handleShowMessageBox(type, message) {
+  if (type === message_box["a" /* default */].confirm) {
+    return Object(app_dialog_service["a" /* default */])({
       type: 'question',
       title: 'Confirm',
       message: message,
@@ -919,7 +945,7 @@ var handleShowMessageBox = function handleShowMessageBox(type, message) {
     });
   }
 
-  return Object(_lib_app_dialog_service_js__WEBPACK_IMPORTED_MODULE_10__["default"])({
+  return Object(app_dialog_service["a" /* default */])({
     type: 'info',
     title: 'Notice',
     message: message,
@@ -934,12 +960,12 @@ var handleShowMessageBox = function handleShowMessageBox(type, message) {
  */
 
 
-/* harmony default export */ __webpack_exports__["default"] = (function (appTarget) {
-  _containers_gui_jsx__WEBPACK_IMPORTED_MODULE_6__["default"].setAppElement(appTarget); // note that redux's 'compose' function is just being used as a general utility to make
+/* harmony default export */ var render_gui = __webpack_exports__["default"] = (function (appTarget) {
+  gui["a" /* default */].setAppElement(appTarget); // note that redux's 'compose' function is just being used as a general utility to make
   // the hierarchy of HOC constructor calls clearer here; it has nothing to do with redux's
   // ability to compose reducers.
 
-  var WrappedGui = Object(redux__WEBPACK_IMPORTED_MODULE_3__["compose"])(_lib_app_state_hoc_jsx__WEBPACK_IMPORTED_MODULE_5__["default"], _lib_hash_parser_hoc_jsx__WEBPACK_IMPORTED_MODULE_7__["default"])(_containers_gui_jsx__WEBPACK_IMPORTED_MODULE_6__["default"]); // TODO a hack for testing the backpack, allow backpack host to be set by url param
+  var WrappedGui = Object(es["d" /* compose */])(app_state_hoc["a" /* default */], hash_parser_hoc["a" /* default */])(gui["a" /* default */]); // TODO a hack for testing the backpack, allow backpack host to be set by url param
 
   var backpackHostMatches = window.location.href.match(/[?&]backpack_host=([^&]*)&?/);
   var backpackHost = backpackHostMatches ? backpackHostMatches[1] : null;
@@ -957,49 +983,51 @@ var handleShowMessageBox = function handleShowMessageBox(type, message) {
     }
   }
 
-  if (false) {} // important: this is checking whether `simulateScratchDesktop` is truthy, not just defined!
+  if ( true && (typeof window === "undefined" ? "undefined" : _typeof(window)) === 'object') {
+    // Warn before navigating away
+    window.onbeforeunload = function () {
+      return true;
+    };
+  } // important: this is checking whether `simulateScratchDesktop` is truthy, not just defined!
 
 
-  var guiElement = simulateScratchDesktop ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(WrappedGui, {
+  var guiElement = simulateScratchDesktop ? /*#__PURE__*/react_default.a.createElement(WrappedGui, {
     canEditTitle: true,
     isScratchDesktop: true,
     onClickAbout: onClickAbout,
     showTelemetryModal: true,
     canSave: false,
-    onTelemetryModalCancel: handleTelemetryModalCancel,
-    onTelemetryModalOptIn: handleTelemetryModalOptIn,
-    onTelemetryModalOptOut: handleTelemetryModalOptOut,
-    onAbortUpdate: onAbortUpdate,
-    onClickCheckUpdate: onClickCheckUpdate,
-    onClickUpdate: onClickUpdate,
-    onClickClearCache: onClickClearCache,
-    onClickInstallDriver: onClickInstallDriver,
-    onShowMessageBox: handleShowMessageBox
-  }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(WrappedGui, {
+    onTelemetryModalCancel: render_gui_handleTelemetryModalCancel,
+    onTelemetryModalOptIn: render_gui_handleTelemetryModalOptIn,
+    onTelemetryModalOptOut: render_gui_handleTelemetryModalOptOut,
+    onAbortUpdate: render_gui_onAbortUpdate,
+    onClickCheckUpdate: render_gui_onClickCheckUpdate,
+    onClickUpdate: render_gui_onClickUpdate,
+    onClickClearCache: render_gui_onClickClearCache,
+    onClickInstallDriver: render_gui_onClickInstallDriver,
+    onShowMessageBox: render_gui_handleShowMessageBox
+  }) : /*#__PURE__*/react_default.a.createElement(WrappedGui, {
     canEditTitle: true,
     backpackVisible: true,
     showComingSoon: true,
     backpackHost: backpackHost,
     canSave: false,
-    onShowMessageBox: handleShowMessageBox
+    onClickAbout: webAboutMenu,
+    onShowMessageBox: render_gui_handleShowMessageBox
   });
-  react_dom__WEBPACK_IMPORTED_MODULE_1___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(PlaygroundApp, {
+  react_dom_default.a.render( /*#__PURE__*/react_default.a.createElement(render_gui_PlaygroundApp, {
     guiElement: guiElement
   }), appTarget);
 });
 
 /***/ }),
 
-/***/ 1:
-/*!*******************************************!*\
-  !*** ./locale-data/complete.js (ignored) ***!
-  \*******************************************/
-/*! no static exports found */
-/***/ (function(module, exports) {
+/***/ 777:
+/***/ (function(module) {
 
-/* (ignored) */
+module.exports = JSON.parse("{\"a\":\"RoboCoders Studio\",\"b\":\"1.0.0\"}");
 
 /***/ })
 
-},[["./src/playground/index.jsx","lib.min"]]]);
+},[[1462,0]]]);
 //# sourceMappingURL=gui.js.map
