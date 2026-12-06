@@ -19,7 +19,7 @@ var options = {"hmr":true}
 options.transform = transform
 options.insertInto = undefined;
 
-var update = __webpack_require__(31)(content, options);
+var update = __webpack_require__(32)(content, options);
 
 if(content.locals) module.exports = content.locals;
 
@@ -27,29 +27,29 @@ if(false) {}
 
 /***/ }),
 
-/***/ 1462:
+/***/ 1461:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var es6_object_assign_auto__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1463);
+/* harmony import */ var es6_object_assign_auto__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1462);
 /* harmony import */ var es6_object_assign_auto__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(es6_object_assign_auto__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var core_js_fn_array_includes__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(1465);
+/* harmony import */ var core_js_fn_array_includes__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(1464);
 /* harmony import */ var core_js_fn_array_includes__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(core_js_fn_array_includes__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var core_js_fn_promise_finally__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(1477);
+/* harmony import */ var core_js_fn_promise_finally__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(1476);
 /* harmony import */ var core_js_fn_promise_finally__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_fn_promise_finally__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var intl__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(1494);
+/* harmony import */ var intl__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(1493);
 /* harmony import */ var intl__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(intl__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */ var regenerator_runtime_runtime__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(1497);
+/* harmony import */ var regenerator_runtime_runtime__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(1496);
 /* harmony import */ var regenerator_runtime_runtime__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(regenerator_runtime_runtime__WEBPACK_IMPORTED_MODULE_4__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(0);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(146);
+/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(145);
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var _lib_analytics__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(167);
-/* harmony import */ var _lib_app_state_hoc_jsx__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(330);
-/* harmony import */ var _components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(544);
-/* harmony import */ var _lib_supported_browser__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(545);
+/* harmony import */ var _lib_analytics__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(165);
+/* harmony import */ var _lib_app_state_hoc_jsx__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(328);
+/* harmony import */ var _components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(542);
+/* harmony import */ var _lib_supported_browser__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(543);
 /* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(1182);
 /* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(_index_css__WEBPACK_IMPORTED_MODULE_11__);
 // Polyfills
@@ -80,7 +80,7 @@ document.body.appendChild(appTarget);
 if (Object(_lib_supported_browser__WEBPACK_IMPORTED_MODULE_10__[/* default */ "a"])()) {
   // require needed here to avoid importing unsupported browser-crashing code
   // at the top level
-  __webpack_require__(2350).default(appTarget);
+  __webpack_require__(2349).default(appTarget);
 } else {
   _components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__[/* default */ "a"].setAppElement(appTarget);
   var WrappedBrowserModalComponent = Object(_lib_app_state_hoc_jsx__WEBPACK_IMPORTED_MODULE_8__[/* default */ "a"])(_components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__[/* default */ "a"], true
@@ -97,18 +97,18 @@ if (Object(_lib_supported_browser__WEBPACK_IMPORTED_MODULE_10__[/* default */ "a
 
 /***/ }),
 
-/***/ 1496:
+/***/ 1495:
 /***/ (function(module, exports) {
 
 /* (ignored) */
 
 /***/ }),
 
-/***/ 185:
+/***/ 181:
 /***/ (function(module, exports, __webpack_require__) {
 
 
-var content = __webpack_require__(2319);
+var content = __webpack_require__(2318);
 
 if(typeof content === 'string') content = [[module.i, content, '']];
 
@@ -122,7 +122,7 @@ var options = {"hmr":true}
 options.transform = transform
 options.insertInto = undefined;
 
-var update = __webpack_require__(31)(content, options);
+var update = __webpack_require__(32)(content, options);
 
 if(content.locals) module.exports = content.locals;
 
@@ -133,7 +133,7 @@ if(false) {}
 /***/ 1899:
 /***/ (function(module, exports, __webpack_require__) {
 
-exports = module.exports = __webpack_require__(30)(false);
+exports = module.exports = __webpack_require__(31)(false);
 // imports
 
 
@@ -147,10 +147,10 @@ exports.locals = {
 
 /***/ }),
 
-/***/ 2319:
+/***/ 2318:
 /***/ (function(module, exports, __webpack_require__) {
 
-exports = module.exports = __webpack_require__(30)(false);
+exports = module.exports = __webpack_require__(31)(false);
 // imports
 
 
@@ -182,7 +182,7 @@ exports.locals = {
 
 /***/ }),
 
-/***/ 2350:
+/***/ 2349:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -194,7 +194,7 @@ var react = __webpack_require__(0);
 var react_default = /*#__PURE__*/__webpack_require__.n(react);
 
 // EXTERNAL MODULE: ./node_modules/react-dom/index.js
-var react_dom = __webpack_require__(146);
+var react_dom = __webpack_require__(145);
 var react_dom_default = /*#__PURE__*/__webpack_require__.n(react_dom);
 
 // EXTERNAL MODULE: ./node_modules/prop-types/index.js
@@ -202,31 +202,31 @@ var prop_types = __webpack_require__(1);
 var prop_types_default = /*#__PURE__*/__webpack_require__.n(prop_types);
 
 // EXTERNAL MODULE: ./node_modules/redux/es/index.js + 6 modules
-var es = __webpack_require__(114);
+var es = __webpack_require__(112);
 
 // EXTERNAL MODULE: ./node_modules/react-intl/lib/index.es.js + 1 modules
 var index_es = __webpack_require__(5);
 
 // EXTERNAL MODULE: ./src/lib/app-state-hoc.jsx + 1 modules
-var app_state_hoc = __webpack_require__(330);
+var app_state_hoc = __webpack_require__(328);
 
-// EXTERNAL MODULE: ./src/containers/gui.jsx + 300 modules
-var gui = __webpack_require__(352);
+// EXTERNAL MODULE: ./src/containers/gui.jsx + 295 modules
+var gui = __webpack_require__(351);
 
 // EXTERNAL MODULE: ./src/lib/hash-parser-hoc.jsx
-var hash_parser_hoc = __webpack_require__(396);
+var hash_parser_hoc = __webpack_require__(395);
 
 // EXTERNAL MODULE: ./src/lib/log.js
 var log = __webpack_require__(84);
 
 // EXTERNAL MODULE: ./src/lib/message-box.js
-var message_box = __webpack_require__(247);
+var message_box = __webpack_require__(245);
 
 // EXTERNAL MODULE: ./src/lib/app-dialog-service.js + 1 modules
-var app_dialog_service = __webpack_require__(254);
+var app_dialog_service = __webpack_require__(290);
 
 // EXTERNAL MODULE: ./src/components/home-screen/home-screen.css
-var home_screen = __webpack_require__(185);
+var home_screen = __webpack_require__(181);
 var home_screen_default = /*#__PURE__*/__webpack_require__.n(home_screen);
 
 // CONCATENATED MODULE: ./src/components/home-screen/home-screen.jsx
@@ -708,7 +708,7 @@ home_screen_HomeScreen.propTypes = {
 };
 /* harmony default export */ var home_screen_home_screen = (home_screen_HomeScreen);
 // EXTERNAL MODULE: ../openblock-desktop/package.json
-var openblock_desktop_package = __webpack_require__(778);
+var openblock_desktop_package = __webpack_require__(777);
 
 // CONCATENATED MODULE: ./src/playground/render-gui.jsx
 function _typeof(obj) { "@babel/helpers - typeof"; if (typeof Symbol === "function" && typeof Symbol.iterator === "symbol") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }; } return _typeof(obj); }
@@ -754,6 +754,12 @@ function render_gui_arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
    finished loading (Redux-driven, not a guessed delay), which is also exactly when
    menu-bar has mounted — so the pending event is held until then. On later visits the
    editor is already mounted and ready, so it dispatches immediately. */
+// Keep this site's storage (projects, the laptop's board pairing key) even when the disk runs low: without it the
+// browser may clear it, and every board would need its cable again.
+
+if (typeof navigator !== 'undefined' && navigator.storage && navigator.storage.persist) {
+  navigator.storage.persist().catch(function () {});
+}
 
 var render_gui_PlaygroundApp = function PlaygroundApp(_ref) {
   var guiElement = _ref.guiElement;
@@ -809,7 +815,9 @@ var render_gui_PlaygroundApp = function PlaygroundApp(_ref) {
   }, [guiMounted, mode]);
 
   var handleSelectMode = function handleSelectMode(modeId) {
-    if (modeId === 'robotics') {
+    if (modeId === 'blocks') {
+      pendingEventRef.current = 'robocoders:open-blocks';
+    } else if (modeId === 'robotics') {
       pendingEventRef.current = 'robocoders:open-robotics';
     } else if (modeId === 'ml') {
       pendingEventRef.current = 'robocoders:open-ml';
@@ -1022,12 +1030,12 @@ var render_gui_handleShowMessageBox = function handleShowMessageBox(type, messag
 
 /***/ }),
 
-/***/ 778:
+/***/ 777:
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"a\":\"RoboCoders Studio\",\"b\":\"1.0.0\"}");
 
 /***/ })
 
-},[[1462,0]]]);
+},[[1461,0]]]);
 //# sourceMappingURL=gui.js.map
