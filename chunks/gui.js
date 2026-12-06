@@ -1,7 +1,7 @@
 var GUI =
 (window["webpackJsonpGUI"] = window["webpackJsonpGUI"] || []).push([[7],{
 
-/***/ 1181:
+/***/ 1182:
 /***/ (function(module, exports, __webpack_require__) {
 
 
@@ -48,9 +48,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_6__);
 /* harmony import */ var _lib_analytics__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(167);
 /* harmony import */ var _lib_app_state_hoc_jsx__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(330);
-/* harmony import */ var _components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(543);
-/* harmony import */ var _lib_supported_browser__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(544);
-/* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(1181);
+/* harmony import */ var _components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(544);
+/* harmony import */ var _lib_supported_browser__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(545);
+/* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(1182);
 /* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(_index_css__WEBPACK_IMPORTED_MODULE_11__);
 // Polyfills
 
@@ -202,7 +202,7 @@ var prop_types = __webpack_require__(1);
 var prop_types_default = /*#__PURE__*/__webpack_require__.n(prop_types);
 
 // EXTERNAL MODULE: ./node_modules/redux/es/index.js + 6 modules
-var es = __webpack_require__(113);
+var es = __webpack_require__(114);
 
 // EXTERNAL MODULE: ./node_modules/react-intl/lib/index.es.js + 1 modules
 var index_es = __webpack_require__(5);
@@ -223,7 +223,7 @@ var log = __webpack_require__(84);
 var message_box = __webpack_require__(247);
 
 // EXTERNAL MODULE: ./src/lib/app-dialog-service.js + 1 modules
-var app_dialog_service = __webpack_require__(253);
+var app_dialog_service = __webpack_require__(254);
 
 // EXTERNAL MODULE: ./src/components/home-screen/home-screen.css
 var home_screen = __webpack_require__(185);
@@ -708,7 +708,7 @@ home_screen_HomeScreen.propTypes = {
 };
 /* harmony default export */ var home_screen_home_screen = (home_screen_HomeScreen);
 // EXTERNAL MODULE: ../openblock-desktop/package.json
-var openblock_desktop_package = __webpack_require__(777);
+var openblock_desktop_package = __webpack_require__(778);
 
 // CONCATENATED MODULE: ./src/playground/render-gui.jsx
 function _typeof(obj) { "@babel/helpers - typeof"; if (typeof Symbol === "function" && typeof Symbol.iterator === "symbol") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }; } return _typeof(obj); }
@@ -1022,7 +1022,7 @@ var render_gui_handleShowMessageBox = function handleShowMessageBox(type, messag
 
 /***/ }),
 
-/***/ 777:
+/***/ 778:
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"a\":\"RoboCoders Studio\",\"b\":\"1.0.0\"}");
